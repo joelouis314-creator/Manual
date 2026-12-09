@@ -1,0 +1,19 @@
+UAD · BIBLIOTECA PRÁCTICA
+
+ARCHIVOS
+index.html: aplicación completa y datos de la biblioteca.
+manifest.webmanifest, sw.js, icon-192.png, icon-512.png: instalación PWA y funcionamiento sin conexión.
+
+WINDOWS / PC
+Puedes abrir index.html directamente con Edge, Chrome o Firefox. No necesita internet ni instalar programas.
+
+IPHONE (PWA)
+1. Descomprime el ZIP. Sube index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png a un mismo directorio en un alojamiento HTTPS; por ejemplo, un repositorio independiente en GitHub Pages.
+2. En GitHub, Settings > Pages, elige Deploy from a branch, main y / (root), y guarda. Abre en Safari la dirección de la publicación cuando esté disponible.
+3. En Safari, pulsa Compartir > Añadir a pantalla de inicio. Si se ofrece «Abrir como app web», mantenlo activado.
+4. Abre el nuevo icono con internet la primera vez. Comprueba en Inicio o Lectura que figure «Lista para usar sin conexión». Prueba en modo avión.
+
+Los archivos HTML guardados en la app Archivos del iPhone pueden abrirse en una vista previa que no ejecute JavaScript de forma fiable. Por eso se recomienda la instalación PWA desde Safari. Se necesita internet para publicar y efectuar la primera carga; luego el contenido y el buscador funcionan offline. iOS puede liberar los datos de sitios o apps web: en ese caso se debe volver a abrir con conexión. Las preferencias y favoritos se guardan localmente y no se sincronizan entre dispositivos. Los enlaces a manuales oficiales necesitan internet.
+
+CONTENIDO
+Se ha reorganizado la edición UAD — Explicaciones claras y aplicaciones prácticas (308 páginas). Se conserva la información técnica de dicha edición en fichas y tablas; no constituye una nueva revisión exhaustiva de especificaciones frente a todos los manuales oficiales.
