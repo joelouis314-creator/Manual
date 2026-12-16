@@ -1,16 +1,1 @@
-{
-  "id": "./",
-  "name": "UAD · Biblioteca práctica",
-  "short_name": "UAD Consulta",
-  "description": "Biblioteca de controles, modelos y aplicaciones prácticas de plugins UAD, disponible sin conexión.",
-  "lang": "es",
-  "start_url": "./index.html#home",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#181d1b",
-  "theme_color": "#202521",
-  "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
-  ]
-}
+{"name": "UAD Manual pr\u00e1ctico", "short_name": "UAD Manual", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#24272d", "theme_color": "#24272d", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
